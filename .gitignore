@@ -1,0 +1,25 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+
+# Code::Blocks files
+*.layout
+*.depend
+
+
+# Build directories
+bin/
+obj/
+Build/
+build/
+
+# Debug and Release folders
+Debug/
+Release/
+
+
+
